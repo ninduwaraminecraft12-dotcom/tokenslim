@@ -1,0 +1,15 @@
+[package]
+name = "tokenslim-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "CLI and stdio MCP server for TokenSlim"
+
+[[bin]]
+name = "tokenslim"
+path = "src/main.rs"
+
+[dependencies]
+tokenslim-core = { path = "../tokenslim-core" }

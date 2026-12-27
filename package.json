@@ -1,0 +1,43 @@
+{
+  "name": "tokenslim",
+  "version": "0.1.0",
+  "description": "High-speed AI output, terminal log, stack-trace, and JSON token compressor (Pure Rust + Zero-Import WASM + MCP)",
+  "type": "module",
+  "license": "MIT",
+  "main": "./js/index.mjs",
+  "exports": {
+    ".": "./js/index.mjs"
+  },
+  "bin": {
+    "tokenslim": "./bin/tokenslim.mjs",
+    "tokenslim-mcp": "./bin/tokenslim-mcp.mjs"
+  },
+  "files": [
+    "wasm/tokenslim.wasm",
+    "js/index.mjs",
+    "bin/tokenslim.mjs",
+    "bin/tokenslim-mcp.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node ./js/e2e_verify.mjs",
+    "bench": "node ./bin/tokenslim.mjs bench",
+    "mcp": "node ./bin/tokenslim-mcp.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "llm",
+    "tokens",
+    "compression",
+    "mcp",
+    "claude-code",
+    "cursor",
+    "antigravity",
+    "wasm",
+    "rust",
+    "logs"
+  ]
+}

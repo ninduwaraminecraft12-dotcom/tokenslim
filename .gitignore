@@ -1,0 +1,15 @@
+# Rust build artifacts
+/target/
+/out/
+
+# Node dependencies (none required at runtime, but ignore if created)
+/node_modules/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Keep prebuilt zero-import WASM binary tracked
+!/wasm/tokenslim.wasm
