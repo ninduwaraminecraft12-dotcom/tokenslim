@@ -10,9 +10,11 @@ members = [
 version = "0.1.0"
 edition = "2021"
 license = "MIT"
-authors = ["TokenSlim Contributors"]
-description = "High-speed lossless-error AI output, terminal log, stack-trace, and JSON token compressor"
-repository = "https://github.com/tokenslim/tokenslim"
+authors = ["Nemitha Ninduwara"]
+description = "Lossless-error AI output, terminal log, stack-trace, and JSON token compressor with CLI, MCP, and WASM"
+repository = "https://github.com/ninduwaraminecraft12-dotcom/tokenslim"
+keywords = ["ai-agents","tokens","compression","mcp","wasm"]
+categories = ["command-line-utilities","development-tools"]
 
 [profile.release]
 opt-level = 3

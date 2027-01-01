@@ -1,5 +1,7 @@
 # TokenSlim
 
+[![CI](https://github.com/ninduwaraminecraft12-dotcom/tokenslim/actions/workflows/ci.yml/badge.svg)](https://github.com/ninduwaraminecraft12-dotcom/tokenslim/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) ![Zero Dependencies](https://img.shields.io/badge/dependencies-zero%20(std%20only)-brightgreen.svg)
+
 **A high-speed, zero-dependency pure-Rust AI output, terminal log, stack-trace, and JSON token compressor proxy for Claude Code, Antigravity (AGY), Cursor, Codex, and LLM pipelines — CLI, MCP server, and zero-import WebAssembly.**
 
 AI coding agents burn 60%–80% of their context window on noisy `cargo test` / `jest` / `pytest` passing lines, ANSI spinner floods, deep framework stack frames, `Cargo.lock` diffs, and repetitive JSON arrays. **TokenSlim** shrinks raw tool outputs by **89%–97%** while guaranteeing **100% lossless retention of compiler diagnostics, failed assertions, error records, and `file:line:col` spans**.

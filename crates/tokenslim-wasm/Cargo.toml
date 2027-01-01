@@ -3,9 +3,11 @@ name = "tokenslim-wasm"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
+description.workspace = true
+keywords.workspace = true
+categories.workspace = true
 authors.workspace = true
 repository.workspace = true
-description = "Zero-import WebAssembly bindings for TokenSlim"
 
 [lib]
 crate-type = ["cdylib", "rlib"]
